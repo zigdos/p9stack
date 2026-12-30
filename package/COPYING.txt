@@ -1,0 +1,8 @@
+The programs contain work of others:
+
+Inter font: Copyright 2020 The Inter Project Authors, SIL Open Font License
+1.1, see OFL.txt.
+
+FreeType (Windows and macOS): Portions of this software are copyright (c) 2026
+The FreeType Project (https://freetype.org). All rights reserved. Used under
+the FreeType License.
